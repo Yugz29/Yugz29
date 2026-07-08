@@ -16,8 +16,8 @@
 > Tagline: Your dev knowledge, everywhere, instantly.
 ---
 
-### [Pulse](https://github.com/Yugz29/Pulse)
-> Pulse is MacOS ambient agent · A local context, memory and control layer between you and the AI.
+### [Pulse V2](https://github.com/Yugz29/Pulse_V2)
+> Refocusing: Pulse V2 monitors local development activity, maintains a local append-only log, groups events into sessions, and reconstructs a clear overview of the current day.
 
 ---
 
