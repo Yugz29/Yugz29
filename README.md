@@ -16,7 +16,7 @@
 > Tagline: Your dev knowledge, everywhere, instantly.
 ---
 
-### [Pulse V2](https://github.com/Yugz29/Pulse_V2)
+### [Pulse Core](https://github.com/Yugz29/Pulse_Core) & [Pulse Lab](https://github.com/Yugz29/Pulse_Lab)
 > Refocusing: Pulse V2 monitors local development activity, maintains a local append-only log, groups events into sessions, and reconstructs a clear overview of the current day.
 
 ---
