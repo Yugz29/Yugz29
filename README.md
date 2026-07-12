@@ -13,18 +13,17 @@
 
 ### [📓 DevNote](https://github.com/Yugz29/DevNote)
 > Unified web application to centralize, organize, and instantly retrieve technical knowledge.
-> Tagline: Your dev knowledge, everywhere, instantly.
 ---
 
 ### [Pulse Core](https://github.com/Yugz29/Pulse_Core) & [Pulse Lab](https://github.com/Yugz29/Pulse_Lab)
-> Pulse is split into two parts :
-  > Core, which observes local development activity, groups events into sessions, and reconstructs the day.
+> Pulse is split into two parts :<br>
+  > Core, which observes local development activity, groups events into sessions, and reconstructs the day.<br>
   > Lab, where the more ambitious ideas around context, memory, and ambient assistance are explored.
 
 ---
 
 ### [🔵 Cortex](https://github.com/Yugz29/Cortex)
-> Cortex is a local-first code quality monitor that runs quietly in the background and tells you what's actually wrong, before it becomes a problem.
+> Cortex is a local-first code review tool that identifies maintainability risks, highlights the files and functions that deserve attention, and helps you understand where a codebase is becoming fragile.
 
 ---
 
@@ -34,7 +33,8 @@
 ---
 
 ### [💵 CryptoPredict](https://github.com/Yugz29/CryptoPredict)
-> Bitcoin price prediction project with LSTM, ⚠️ Warning: Purely experimental project. Do not use for actual trading.
+> Bitcoin price prediction project with LSTM<br>
+> ⚠️ Warning : Purely experimental project. Do not use for actual trading.
 
 ---
 
