@@ -1,84 +1,80 @@
-<div align="center">
+# Yann Duzelier
 
-# 👋🏼 Hi, I'm Yann
+**Developer building tools that turn code, activity and knowledge into usable context.**
 
-### 🎓 FullStack Developer
+I like software that stays close to the machine, makes hidden state observable, and gives humans better information before asking automation to act.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/yann-duzelier-096960353)
-[![Profile Views](https://komarev.com/ghpvc/?username=Yugz29&style=for-the-badge&color=blue)](https://github.com/Yugz29)
+```text
+code       ──► Cortex  ──► structure · risk · evolution
+activity   ──► Pulse   ──► context · memory · continuity
+knowledge  ──► DevNote ──► capture · search · reuse
+```
 
-</div>
+## Selected systems
 
-## 🚀 Projects
+### [Pulse](https://github.com/Yugz29/Pulse)
 
-### [📓 DevNote](https://github.com/Yugz29/DevNote)
-> Unified web application to centralize, organize, and instantly retrieve technical knowledge.
----
+A local-first context system for development on macOS.
 
-### [Pulse Core](https://github.com/Yugz29/Pulse_Core) & [Pulse Lab](https://github.com/Yugz29/Pulse_Lab)
-> Pulse is split into two parts :<br>
-  > Core, which observes local development activity, groups events into sessions, and reconstructs the day.<br>
-  > Lab, where the more ambitious ideas around context, memory, and ambient assistance are explored.
+It observes files, terminal activity, Git, applications and agent sessions through a deterministic core, then builds context and memory on top of those facts.
 
----
+`Python` · `SQLite` · `macOS` · `MLX` · `Local LLMs`
 
-### [🔵 Cortex](https://github.com/Yugz29/Cortex)
-> Cortex is a local-first code review tool that identifies maintainability risks, highlights the files and functions that deserve attention, and helps you understand where a codebase is becoming fragile.
+### [DevNote](https://github.com/Yugz29/DevNote)
 
----
+A developer workspace for keeping technical knowledge usable instead of scattered.
 
-### [🏡 HBnB](https://github.com/Yugz29/holbertonschool-hbnb)
-> HBnB is a simplified version of AirBnB, developed as an educational project to explore full-stack development, object-oriented architecture, and API design.
+Documents, snippets, TODOs, search and project structure in one place, backed by a tested Django API and a React interface.
 
----
+`Python` · `Django` · `React` · `REST` · `381 tests`
 
-### [💵 CryptoPredict](https://github.com/Yugz29/CryptoPredict)
-> Bitcoin price prediction project with LSTM<br>
-> ⚠️ Warning : Purely experimental project. Do not use for actual trading.
+### [Cortex](https://github.com/Yugz29/Cortex)
 
----
+A local-first codebase monitor that turns complexity, Git churn, dependencies and history into actionable signals.
 
-## 🛠️ Skills
+Real-time analysis, adaptive risk scoring, dependency graphs and structured snapshots designed to be useful to both developers and AI assistants.
 
-### 💻 Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-### 🌐 Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-
-### ⚙️ Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+`TypeScript` · `React` · `Electron` · `AST analysis` · `SQLite`
 
 ---
 
-## 📊 GitHub Stats
+## How I build
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yugz29&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yugz29&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages"/>
-</div>
+**Facts before inference.**  
+Keep deterministic state separate from probabilistic interpretation.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Yugz29&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
+**Local by default.**  
+If software can work without sending your code or context elsewhere, it should.
+
+**Observable over magical.**  
+State, decisions and failures should remain inspectable.
+
+**Small cores, replaceable intelligence.**  
+Models and frameworks are components. The architecture should survive their replacement.
 
 ---
 
-## 📬 Contact
+## Foundations
 
-<div align="center">
+```text
+C / Unix / Shell / Data Structures / Networking
+              ↓
+Python / SQL / APIs / Django / Testing
+              ↓
+TypeScript / React / Electron / Web
+              ↓
+Swift / macOS / Local systems
+              ↓
+LLMs / Context / Memory / Agents
+```
 
-[![LinkedIn](https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/yann-duzelier-096960353)
+I started experimenting with software before becoming a developer:  
+[CryptoPredict](https://github.com/Yugz29/CryptoPredict) began in 2023 as five increasingly ambitious attempts to predict Bitcoin prices with LSTMs.
 
-</div>
+The prediction wasn't the important part.
+
+**Building the system was.**
+
+---
+
+[Portfolio](https://yugz29.github.io/yannduzelier/) · Rennes, France
