@@ -1,79 +1,59 @@
-# Yann Duzelier
+Code that runs locally, data that stays on the machine.  
+Most of my projects start from an everyday need and run on my Mac.  
+A lot of them are experiments, I try an idea and keep what holds up.
 
-**Developer building tools that turn code, activity and knowledge into usable context.**
+---
 
-I like software that stays close to the machine, makes hidden state observable, and gives humans better information before asking automation to act.
+## Side projects
 
-```text
-code       ──► Cortex  ──► structure · risk · evolution
-activity   ──► Pulse   ──► context · memory · continuity
-knowledge  ──► DevNote ──► capture · search · reuse
-```
+### Pulse Watch · *private*
 
-## Selected systems
+Apple Watch app to approve Claude Code requests without being at the Mac.  
+A PermissionRequest hook hands the request to a Node.js bridge on the Mac, and the watch answers over the local network. Pairing with a 6-digit code, end-to-end encryption (X25519, AES-GCM).
 
-### [Pulse](https://github.com/Yugz29/Pulse)
+`Swift` · `watchOS` · `Node.js`
 
-A local-first context system for development on macOS.
+### LinkNote · *private*
 
-It observes files, terminal activity, Git, applications and agent sessions through a deterministic core, then builds context and memory on top of those facts.
+Mac app that gathers my links and keeps a copy of every GitHub repo, even if the link goes dead.  
+Safari extension, macOS share extension for X or Instagram, import of starred repos from GitHub, and an iPhone shortcut through iCloud Drive. SwiftData, on-device translation, and an MCP server through which my AI agents suggest how to file each link before I approve.
 
-`Python` · `SQLite` · `macOS` · `MLX` · `Local LLMs`
+`Swift` · `SwiftUI` · `SwiftData` · `Safari Extension` · `Python` · `MCP`
 
-### [DevNote](https://github.com/Yugz29/DevNote)
+### Ankou · *private*
 
-A developer workspace for keeping technical knowledge usable instead of scattered.
+macOS app to monitor, clean up and secure my Mac, from memory all the way to the network.  
+Memory and processes, cache cleanup that always goes through the Trash, everything that launches on its own at startup, devices on the local network and a 3D globe of every app's connections. Metal rendering, menu bar, and an MCP server that Pulse reads.
 
-Documents, snippets, TODOs, search and project structure in one place, backed by a tested Django API and a React interface.
+`Swift` · `SwiftUI` · `Metal` · `Python` · `MCP`
 
-`Python` · `Django` · `React` · `REST` · `381 tests`
+### Yzù · *private*
+
+Mac and iPhone app to follow and control my Bambu Lab A1 3D printer.  
+3D view of the layers, live or from a G-code file, printer camera, pause, speed and light, notifications and a widget. Swift engine, MQTT and FTPS over the local network, SceneKit rendering.
+
+`Swift` · `SwiftUI` · `SceneKit` · `MQTT` · `WidgetKit` · `iOS`
+
+### Pulse · *private*
+
+My assistant on the Mac. It follows my day, tells me what is waiting for me, answers by voice and runs the house with my approval.  
+A Python core observes without any model (apps, terminal, Git, coding agents, GitHub, calendar) and encrypts its trace with SQLCipher. The SwiftUI app lives in the notch. Hermes is the brain inside a sandbox, every way out asks for Touch ID, the voice runs locally with MLX, the house goes through Home Assistant, and the memory is shared by all my AI agents over MCP.
+
+`Python` · `Swift` · `SwiftUI` · `SQLCipher` · `MLX` · `MCP`
 
 ### [Cortex](https://github.com/Yugz29/Cortex)
 
-A local-first codebase monitor that turns complexity, Git churn, dependencies and history into actionable signals.
+Desktop app that scores the risk of every code file and shows the project as a graph, all the way to virtual reality on the Quest 3.  
+Electron and React, analysis of TypeScript, Python and Swift, Git churn, security scan, built-in editor, history in SQLite and a WebXR client in Three.js.
 
-Real-time analysis, adaptive risk scoring, dependency graphs and structured snapshots designed to be useful to both developers and AI assistants.
+`TypeScript` · `React` · `Electron` · `Three.js` · `WebXR` · `SQLite`
 
-`TypeScript` · `React` · `Electron` · `AST analysis` · `SQLite`
+### [DevNote](https://github.com/Yugz29/DevNote)
 
----
+Web app to keep docs, code snippets and TODOs in one place, project by project.  
+Block editor with Mermaid and PDF export, kanban TODOs, global search, API tokens and a Python client. Django REST on one side, React with Vite on the other.
 
-## How I build
-
-**Facts before inference.**  
-Keep deterministic state separate from probabilistic interpretation.
-
-**Local by default.**  
-If software can work without sending your code or context elsewhere, it should.
-
-**Observable over magical.**  
-State, decisions and failures should remain inspectable.
-
-**Small cores, replaceable intelligence.**  
-Models and frameworks are components. The architecture should survive their replacement.
-
----
-
-## Foundations
-
-```text
-C / Unix / Shell / Data Structures / Networking
-              ↓
-Python / SQL / APIs / Django / Testing
-              ↓
-TypeScript / React / Electron / Web
-              ↓
-Swift / macOS / Local systems
-              ↓
-LLMs / Context / Memory / Agents
-```
-
-I started experimenting with software before becoming a developer:  
-[CryptoPredict](https://github.com/Yugz29/CryptoPredict) began in 2023 as five increasingly ambitious attempts to predict Bitcoin prices with LSTMs.
-
-The prediction wasn't the important part.
-
-**Building the system was.**
+`Python` · `Django` · `React` · `Vite` · `SQLite`
 
 ---
 
