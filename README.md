@@ -13,21 +13,21 @@ A PermissionRequest hook hands the request to a Node.js bridge on the Mac, and t
 
 `Swift` · `watchOS` · `Node.js`
 
-### LinkNote · *private*
+### [LinkNote](https://github.com/Yugz29/LinkNote)
 
 Mac app that gathers my links and keeps a copy of every GitHub repo, even if the link goes dead.  
 Safari extension, macOS share extension for X or Instagram, import of starred repos from GitHub, and an iPhone shortcut through iCloud Drive. SwiftData, on-device translation, and an MCP server through which my AI agents suggest how to file each link before I approve.
 
 `Swift` · `SwiftUI` · `SwiftData` · `Safari Extension` · `Python` · `MCP`
 
-### Ankou · *private*
+### [Ankou](https://github.com/Yugz29/Ankou)
 
 macOS app to monitor, clean up and secure my Mac, from memory all the way to the network.  
 Memory and processes, cache cleanup that always goes through the Trash, everything that launches on its own at startup, devices on the local network and a 3D globe of every app's connections. Metal rendering, menu bar, and an MCP server that Pulse reads.
 
 `Swift` · `SwiftUI` · `Metal` · `Python` · `MCP`
 
-### Yzù · *private*
+### [Yzù](https://github.com/Yugz29/Yzu)
 
 Mac and iPhone app to follow and control my Bambu Lab A1 3D printer.  
 3D view of the layers, live or from a G-code file, printer camera, pause, speed and light, notifications and a widget. Swift engine, MQTT and FTPS over the local network, SceneKit rendering.
